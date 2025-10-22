@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | Hotel Aurora</title>
+  <link rel="stylesheet" href="bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <style>
+    body {
+      background: url('pusatkota.png') no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);  /* warna hitam transparan */
+      backdrop-filter: blur(3px);       /* efek buram */
+      z-index: -1;
+    }
+
+    .login-card {
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .login-card h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-weight: bold;
+      color: #1b1b1b;
+    }
+
+    .form-control {
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 10px;
+    }
+
+    .btn-login {
+      background-color: #1a1a1a;
+      color: white;
+      font-size: 16px;
+      padding: 10px;
+      border-radius: 10px;
+      transition: 0.3s;
+      width: 100%;
+    }
+
+    .btn-login:hover {
+      background-color: #859100;
+    }
+
+    .text-muted a {
+      text-decoration: none;
+      color: #0d6efd;
+    }
+
+    .text-muted a:hover {
+      text-decoration: underline;
+    }
+
+    .logo {
+      display: block;
+      margin: 0 auto 15px auto;
+      width: 120px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-card">
+    <!-- Logo -->
+    <img src="logobaru-removebg-preview.png" alt="Logo Hotel" class="logo">
+
+    <!-- Judul -->
+    <h2>Login</h2>
+
+    <!-- Form -->
+    <form>
+      <div class="mb-3">
+        <label for="email" class="form-label">Email</label>
+        <input type="email" id="email" class="form-control" placeholder="Masukkan email Anda" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="password" class="form-label">Password</label>
+        <input type="password" id="password" class="form-control" placeholder="Masukkan password" required>
+      </div>
+
+      <button type="submit" class="btn btn-login">Masuk</button>
+    </form>
+
+    <!-- Link tambahan -->
+    <div class="text-center mt-3 text-muted">
+      <small>Belum punya akun? <a href="pendaftaran.html">Daftar</a></small><br>
+      <small><a href="#">Lupa Password?</a></small><hr>
+      <a href="Hotel.html">Anggap saja sudah login</a>
+    </div>
+  </div>
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+  
+
+</body>
+</html>

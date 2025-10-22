@@ -1,0 +1,170 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <title>Landing page Hotel</title> 
+    <style> 
+
+        body { 
+            font-family: Arial, sans-serif; 
+            line-height: 1.6; 
+            margin: 0; 
+            padding: 0; 
+            background-color: #f4f4f4; 
+            color: #333; 
+        } 
+
+        header { 
+            background: linear-gradient(to right, #4a4a4a, #000); 
+            color: #fff; 
+            padding: 2rem; 
+            text-align: center; 
+        } 
+        header h1 { 
+            font-size: 3rem; 
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5); 
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            font-size: 1.2rem;
+        }
+
+        nav { 
+            display: flex; 
+            justify-content: center; 
+            background-color: #444; 
+        } 
+        nav a { 
+            color: #fff; 
+            padding: 1rem; 
+            text-decoration: none; 
+            text-transform: uppercase; 
+            letter-spacing: 0.1rem; 
+            transition: color 0.3s, transform 0.3s; 
+        } 
+        nav a:hover { 
+            color: rgb(123, 174, 22); 
+            transform: scale(1.1); 
+        } 
+
+        section { 
+            padding: 2rem; 
+            margin: 1rem; 
+            background-color: #fff; 
+            border-radius: 8px; 
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+        } 
+
+        footer { 
+            text-align: center; 
+            padding: 1rem; 
+            background-color: #333; 
+            color: #fff; 
+            margin-top: 2rem; 
+        } 
+
+        .food-list { 
+            display: flex; 
+            flex-wrap: wrap; 
+            gap: 20px; 
+            justify-content: center; 
+        } 
+
+        .food-item { 
+            border: 1px solid #ddd; 
+            border-radius: 8px; 
+            overflow: hidden; 
+            width: 300px; 
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+            background-color: #fff; 
+            transition: transform 0.3s; 
+        } 
+
+        .food-item:hover { 
+            transform: scale(1.05);
+        }
+
+        .food-item img { 
+            width: 100%; 
+            height: 200px; 
+            object-fit: cover;
+        } 
+
+        .food-item h3 { 
+            margin: 0; 
+            padding: 10px; 
+            background-color: #f4f4f4; 
+            text-align: center; 
+        } 
+
+        .food-item p { 
+            padding: 10px; 
+            text-align: center; 
+        }
+
+        footer {
+        background-color: #1a1a1a;
+        color: white;
+        text-align: center;
+        padding: 15px 0;
+        font-size: 14px;
+        /* HAPUS position fixed atau absolute */
+        position: static;  
+        width: 100%;
+        }
+
+
+
+
+    </style> 
+</head> 
+<body> 
+
+    <header> 
+        <h1>Hotel Aranew</h1> 
+        <p>Hotel terbaik di kelasnya</p> 
+    </header> 
+
+    <nav>
+        <a href="#about">ABOUT ME</a>
+        <a href="#pelayanan">PELAYANAN</a>
+        <a href="login.html">LOGOUT</a>
+    </nav>
+
+    <section id="about"> 
+        <h2>Selamat Datang di Hotel Aranew</h2> 
+        <p>Ini adalah hotel bintang 5 nomor 1 di Makassar. Banyak Pelayanan dan hal menarik di sini.</p> 
+    </section> 
+
+
+    <section id="Pelayanan"> 
+        <h2>Jenis Pelayanan</h2> 
+        <div class="food-list"> 
+            <div class="food-item"> 
+                <img src="kamar.png" alt="Layanan Kamar"> 
+                <h3>Layanan Kamar</h3> 
+                <p>Layanan Kamar di sini sangat di utamakan. Selalu menerapkan kebersihan dan keramahan dalam pe.</p> 
+            </div> 
+
+            <div class="food-item"> 
+                <img src="pusatkota.png" alt="Pusat Kota"> 
+                <h3>Pusat Kota</h3> 
+                <p>Tempat Yang strategis sangat cocok untuk liburan. dekat dengan pusat kota dan ramai penduduk.</p> 
+            </div> 
+
+            <div class="food-item"> 
+                <img src="makanan.jpg" alt="Makanan"> 
+                <h3>Makanan</h3> 
+                <p>Makanan di sini di sajikan oleh chef profesional dan tempat yang nyaman berupa restoran.</p> 
+            </div> 
+        </div> 
+    </section> 
+    
+
+    <footer class="bg-dark text-white text-center p-3 fixed-bottom"> 
+        <p>&copy; 2025 Andi Tiara Patetei. All rights reserved.</p> 
+    </footer> 
+</body> 
+</html>
